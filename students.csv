@@ -1,4 +1,7 @@
-Name,Age,Grade,Subject
-Alice,20,A,Math
-Bob,21,B,Science
-Charlie,22,A,English
+student_id,name,subject,marks
+101,Anu,Python,85
+102,Rahul,SQL,78
+103,Meera,Pandas,92
+104,Ajay,Python,67
+105,Sara,SQL,88
+106,Vishnu,Pandas,95
